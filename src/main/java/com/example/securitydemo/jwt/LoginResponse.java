@@ -3,23 +3,23 @@ package com.example.securitydemo.jwt;
 import java.util.List;
 
 public class LoginResponse {
-    private String jwrToken;
+    private String jwtToken;
 
     private String username;
     private List<String> roles;
 
     public LoginResponse(String jwrToken, String username, List<String> roles) {
-        this.jwrToken = jwrToken;
+        this.jwtToken = jwrToken;
         this.username = username;
         this.roles = roles;
     }
 
     public String getJwrToken() {
-        return jwrToken;
+        return jwtToken;
     }
 
     public void setJwrToken(String jwrToken) {
-        this.jwrToken = jwrToken;
+        this.jwtToken = jwrToken;
     }
 
     public String getUsername() {
